@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+        h1{
+            color: white;
+        }
+        body {
+            height: 100vh;
+            background: linear-gradient(135deg,#1e1e2f,#2a2a40,#3b3b58);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .loginpage{
+            width: 380px;
+            padding: 40px;
+            border-radius: 20px;
+            backdrop-filter: blur(12px);
+            background: rgba(255, 255, 2555, 0.1);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+        }
+        .loginpage h1{
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 28px;
+            font-weight: 600;
+        }
+        .input-group{
+            margin-bottom: 18px;
+            color: white;
+        }
+        .input-group label{
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .input-group input{
+            width: 100%;
+            margin-top: 6px;
+            padding: 12px 15px;
+            border-radius: 22px;
+            border: none;
+            outline: none;
+            font-size: 15px;
+            background: rgba(255, 255, 255, 0.15);
+            color: white;
+        }
+        .input-group input::placeholder{
+            color: #ddd;
+        }
+        .btn{
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            background: #5e60ff;
+            border: none;
+            border-radius: 12px;
+            font-size: 16px;
+            color: white;
+            cursor: pointer;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        .btn:hover{
+            background: #4b4b4b;
+        }
+        .links{
+            text-align: center;
+            margin-top: 12px;
+        }
+        .links a{
+            color: #c9c9ff;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .links a:hover {
+            text-decoration: underline;
+        }
+
+
+    </style>
+    <header>
+        <title>Login-Page</title>
+    </header>
+    <body>
+        <div class="loginpage" >
+            <h1>Welcome to Login Page</h1>
+
+            <form>
+                <div class="input-group" >
+                    <label>Username</label>
+                    <input type="username" placeholder="Enter the Username"required>
+                </div>
+
+                <div class="input-group" >
+                    <label>Password</label>
+                    <input type="password" placeholder="Enter the Password"required>
+                </div>
+
+                <button class="btn" >Login</button>
+                <div class="links">
+                    <a href="port1.html">Forgot Password</a> |
+                    <a href="#">Register</a>
+                </div>
+
+            </form>
+        </div>
+    </body>
+</html>
